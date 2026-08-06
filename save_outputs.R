@@ -192,7 +192,7 @@ if (length(top1) > 5) {
          p_m2, width = 15, height = 5, dpi = 300)
 }
 
-cat("  Marker outputs saved.\n")
+cat(" Marker outputs saved.\n")
 
 # ------------------------------------------------------------------------------
 # BLOCK 5: RCTD DECONVOLUTION OUTPUTS
@@ -244,7 +244,8 @@ composition <- sapply(cell_type_cols, function(ct) {
 colnames(composition) <- gsub("_", " ", colnames(composition))
 
 write.csv(as.data.frame(composition),
-          "outputs/tables/cluster_celltype_composition.csv")
+          "outputs/tables/cluster_celltype_composition.csv",
+          row.names = FALSE)
 
 pheatmap(
   composition,
