@@ -210,3 +210,7 @@ Dataset-specific findings, result files, intermediate outputs, and analyses
 conducted as part of ongoing or confidential research are not included and
 remain separate from this codebase. Dataset-specific parameters require
 adjustment based on the target tissue, platform, and reference.
+
+Shared for portfolio and demonstration purposes only. No license is granted
+for reuse, modification, or redistribution - please reach out if any discussion
+or collaboration.
