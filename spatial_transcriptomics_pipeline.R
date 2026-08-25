@@ -1,6 +1,6 @@
 # ==============================================================================
 # Spatial Transcriptomics Pipeline - Complete Script
-# Author: CompBio-ResearchAnalyst
+# Author: Rahul V Sangoji
 #
 # Description:
 #   End-to-end Visium spatial transcriptomics analysis pipeline.
